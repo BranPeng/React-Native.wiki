@@ -4,3 +4,6 @@
 [React Native中文网](https://reactnative.cn/)  
 [flex弹性布局学习总结](https://www.cnblogs.com/nuannuan7362/p/5823381.html)  
 [css 布局的几种方式](https://blog.csdn.net/zhang6223284/article/details/81909600)  
+[React Native知识1-FlexBox 布局内容](https://www.cnblogs.com/wujy/p/5841685.html)  
+[React Native中的postion定位](https://blog.csdn.net/al4fun/article/details/80253364)  
+[Centering in CSS: A Complete Guide](https://css-tricks.com/centering-css-complete-guide/#center-horizontally)  
