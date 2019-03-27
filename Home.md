@@ -7,3 +7,5 @@
 [React Native知识1-FlexBox 布局内容](https://www.cnblogs.com/wujy/p/5841685.html)  
 [React Native中的postion定位](https://blog.csdn.net/al4fun/article/details/80253364)  
 [Centering in CSS: A Complete Guide](https://css-tricks.com/centering-css-complete-guide/#center-horizontally)  
+[js设计模式[es6]](https://www.jianshu.com/p/9671deff9e5a)  
+[代理模式[es6]](https://www.jianshu.com/p/d791a84c5733)  
