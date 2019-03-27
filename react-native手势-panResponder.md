@@ -319,5 +319,5 @@ componentWillMount() {
 
 我们通过`{...this._panResponder.panHandlers}`这句把`PanResponder`监听设置到想要设置的组件上，貌似不能设置在我们自定义的组件`CalendarMain`上，我当时试了一下，没有起作用。
 
-[panResponder详解及Demo](https://blog.csdn.net/njafei/article/details/76551176) . 
-[React Native 触摸事件处理详解](https://race604.com/react-native-touch-event/)
+[panResponder详解及Demo](https://blog.csdn.net/njafei/article/details/76551176)  
+[React Native 触摸事件处理详解](https://race604.com/react-native-touch-event/)  
