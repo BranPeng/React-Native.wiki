@@ -10,7 +10,7 @@
 [js设计模式[es6]](https://www.jianshu.com/p/9671deff9e5a)  
 [代理模式[es6]](https://www.jianshu.com/p/d791a84c5733)  
 
-动画：
+动画：  
 [React Native 动画（LayoutAnimation）](https://www.jianshu.com/p/c7151be8d87f)  
 [React Native 动画（Animated）](https://www.jianshu.com/p/7fd37d8ed138)  
 [Lottie-让React-Native动画实现更简单](https://www.jianshu.com/p/eb62279d1e4e)  
@@ -18,3 +18,4 @@
 
 [React Native - transform样式的使用详解（平移、缩放、旋转、倾斜等图形变换）](http://www.hangge.com/blog/cache/detail_1746.html)  
 
+[react native loading 组件](https://github.com/Itangjie/react-native-easy-loading-view)  
